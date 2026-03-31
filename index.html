@@ -1,0 +1,1499 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MITTI — A Parisian Soul Café</title>
+    <meta
+      name="description"
+      content="MITTI is a luxury French-inspired café where earth meets espresso. Experience handcrafted coffee, artisan pastries and warm Parisian ambiance."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Merienda:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ══════════════ CURSOR ══════════════ -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- ══════════════ LOADER ══════════════ -->
+    <div class="page-loader" id="pageLoader">
+      <div class="loader-inner">
+        <span class="loader-logo">MITTI</span>
+        <div class="loader-bar">
+          <div class="loader-fill" id="loaderFill"></div>
+        </div>
+        <span class="loader-sub">Brewing your experience…</span>
+      </div>
+    </div>
+
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav
+      class="navbar"
+      id="navbar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <a href="#hero" class="nav-logo" aria-label="MITTI home">
+        <span class="logo-mark">✦</span> MITTI
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#featured" class="nav-link">Signature</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Stories</a></li>
+        <li><a href="#contact" class="nav-link">Visit</a></li>
+      </ul>
+      <a href="#contact" class="nav-reserve">Reserve a Table</a>
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section class="hero" id="hero" aria-label="Hero">
+      <!-- SVG wave background -->
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <div class="hero-gradient-mesh"></div>
+        <svg
+          class="hero-blob blob-1"
+          viewBox="0 0 600 600"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M310,60 C420,30 540,120 550,230 C560,340 480,430 370,460 C260,490 140,440 100,340 C60,240 90,110 180,70 C230,50 270,75 310,60Z"
+            fill="rgba(192,118,72,0.13)"
+          />
+        </svg>
+        <svg
+          class="hero-blob blob-2"
+          viewBox="0 0 500 500"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M250,40 C350,20 440,100 450,200 C460,300 400,390 300,410 C200,430 100,380 70,280 C40,180 80,80 170,50 C200,38 230,45 250,40Z"
+            fill="rgba(138,154,122,0.1)"
+          />
+        </svg>
+        <svg
+          class="hero-blob blob-3"
+          viewBox="0 0 400 400"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M200,30 C280,10 360,80 370,170 C380,260 320,340 230,350 C140,360 60,300 50,210 C40,120 90,40 170,25 Z"
+            fill="rgba(200,160,80,0.08)"
+          />
+        </svg>
+        <!-- Grain texture -->
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow" data-reveal="fade-up" data-delay="200">
+            <span class="eyebrow-line"></span>
+            Est. 2018 &nbsp;·&nbsp; Jaipur, India
+            <span class="eyebrow-line"></span>
+          </p>
+          <h1 class="hero-title" data-reveal="fade-up" data-delay="350">
+            Where Earth<br />
+            <em class="hero-accent">Meets Espresso</em>
+          </h1>
+          <p class="hero-desc" data-reveal="fade-up" data-delay="500">
+            MITTI is not just a café — it is a feeling. Born in the warm lanes
+            of Jaipur and steeped in Parisian café culture, we brew slow, bake
+            at dawn, and believe that every cup deserves a story. Come linger.
+            Come breathe. Come belong.
+          </p>
+          <div class="hero-actions" data-reveal="fade-up" data-delay="650">
+            <a href="#menu" class="btn-primary">
+              <span>Explore Our Menu</span>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#about" class="btn-outline">Our Story</a>
+          </div>
+          <div class="hero-stats" data-reveal="fade-up" data-delay="800">
+            <div class="h-stat"><strong>6+</strong><span>Years</span></div>
+            <div class="h-stat-divider"></div>
+            <div class="h-stat"><strong>42</strong><span>Menu Items</span></div>
+            <div class="h-stat-divider"></div>
+            <div class="h-stat">
+              <strong>1.2k</strong><span>Daily Guests</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal="fade-left" data-delay="400">
+          <div class="hero-img-frame">
+            <div class="hero-img-main">
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=85&auto=format&fit=crop"
+                alt="Artisan coffee at MITTI"
+                loading="eager"
+              />
+              <div class="hero-img-overlay"></div>
+            </div>
+            <div class="hero-img-float float-a">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=300&q=80&auto=format&fit=crop"
+                alt="MITTI café interior"
+                loading="lazy"
+              />
+            </div>
+            <div class="hero-img-float float-b">
+              <img
+                src="https://images.unsplash.com/photo-1565299543923-37dd37887442?w=250&q=80&auto=format&fit=crop"
+                alt="Fresh croissant"
+                loading="lazy"
+              />
+            </div>
+            <!-- Floating badge -->
+            <div class="hero-award">
+              <span class="award-icon">★</span>
+              <span class="award-text"
+                >Best Café<br /><em>Jaipur 2024</em></span
+              >
+            </div>
+          </div>
+          <!-- Scroll hint -->
+          <div class="scroll-cue" aria-hidden="true">
+            <div class="scroll-line"></div>
+            <span>scroll</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave divider -->
+      <div class="hero-wave" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 100"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 L1440,100 L0,100Z"
+            fill="var(--cream)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══════════════ MARQUEE ══════════════ -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-inner">
+        <div class="marquee-track">
+          <span>Artisan Coffee</span><span class="md">◆</span>
+          <span>French Patisserie</span><span class="md">◆</span>
+          <span>Slow Mornings</span><span class="md">◆</span>
+          <span>Garden Terrace</span><span class="md">◆</span>
+          <span>Handcrafted Blends</span><span class="md">◆</span>
+          <span>Organic Ingredients</span><span class="md">◆</span>
+          <span>Farm to Cup</span><span class="md">◆</span>
+          <span>Artisan Coffee</span><span class="md">◆</span>
+          <span>French Patisserie</span><span class="md">◆</span>
+          <span>Slow Mornings</span><span class="md">◆</span>
+          <span>Garden Terrace</span><span class="md">◆</span>
+          <span>Handcrafted Blends</span><span class="md">◆</span>
+          <span>Organic Ingredients</span><span class="md">◆</span>
+          <span>Farm to Cup</span><span class="md">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════ ABOUT ══════════════ -->
+    <section class="about" id="about" aria-label="About MITTI">
+      <!-- Blob decorators -->
+      <svg
+        class="section-blob ab-blob-1"
+        viewBox="0 0 500 500"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M250,50 C350,30 450,130 440,240 C430,350 340,430 230,420 C120,410 40,320 50,210 C60,100 160,65 250,50Z"
+          fill="rgba(192,118,72,0.07)"
+        />
+      </svg>
+
+      <div class="container">
+        <div class="about-layout">
+          <!-- Visual column -->
+          <div class="about-visuals" data-reveal="fade-right">
+            <div class="av-stack">
+              <div class="av-card av-main">
+                <img
+                  src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=560&q=85&auto=format&fit=crop"
+                  alt="MITTI café warm interior"
+                  loading="lazy"
+                />
+                <div class="av-overlay"></div>
+              </div>
+              <div class="av-card av-accent">
+                <img
+                  src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=360&q=80&auto=format&fit=crop"
+                  alt="Latte art"
+                  loading="lazy"
+                />
+              </div>
+              <div class="av-badge">
+                <div class="av-badge-inner">
+                  <span class="av-num">6+</span>
+                  <span class="av-lbl">Years of<br />Warmth</span>
+                </div>
+              </div>
+              <div class="av-tag">
+                <span>🌱 Organic &amp; Ethical</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Text column -->
+          <div class="about-text" data-reveal="fade-left">
+            <p class="section-eyebrow">Our Story</p>
+            <h2 class="section-heading">
+              Born from Earth,<br />Brewed with Soul
+            </h2>
+            <div class="heading-accent-line"></div>
+
+            <p class="body-para">
+              <em>Mitti</em> — the Hindi word for earth — was more than a name.
+              It was a promise. In 2018, two friends returned from Paris
+              carrying nothing but a worn moleskine of café sketches and a dream
+              too vivid to ignore. They wanted to bring that unhurried Parisian
+              magic — the kind where afternoons stretch long and conversations
+              run deeper than the coffee — back home to Jaipur.
+            </p>
+            <p class="body-para">
+              They found a 100-year-old haveli with leaking ceilings and
+              gorgeous bones. They restored it tile by tile, planted jasmine in
+              the courtyard, sourced single-origin Arabica from Coorg and
+              Yirgacheffe, and hired a Lyonnaise pastry chef to teach their
+              kitchen the art of the croissant.
+            </p>
+            <p class="body-para">
+              Today, MITTI is where mornings begin slowly, where writers write,
+              where lovers linger, and where strangers become regulars. Every
+              cup we pour carries the memory of those rainy Paris afternoons and
+              the warmth of Rajasthani sunsets.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar" data-reveal="fade-up" data-delay="100">
+                <div class="pillar-icon">🌿</div>
+                <h4>Ethically Sourced</h4>
+                <p>
+                  Direct trade with small-batch farms across India and Ethiopia
+                  — traceable from seed to cup.
+                </p>
+              </div>
+              <div class="pillar" data-reveal="fade-up" data-delay="200">
+                <div class="pillar-icon">🥐</div>
+                <h4>Baked at 5 AM</h4>
+                <p>
+                  Our pastry kitchen starts before the city wakes. Every
+                  croissant is laminated by hand, every bread shaped with
+                  intention.
+                </p>
+              </div>
+              <div class="pillar" data-reveal="fade-up" data-delay="300">
+                <div class="pillar-icon">🏛️</div>
+                <h4>Haveli Heritage</h4>
+                <p>
+                  Set in a restored 100-year-old haveli with original stone
+                  floors, terracotta walls, and a jasmine-draped garden
+                  courtyard.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave divider bottom -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 80"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z"
+            fill="var(--cream-dark)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══════════════ MENU ══════════════ -->
+    <section class="menu-section" id="menu" aria-label="Our Menu">
+      <div class="menu-bg-wrap" aria-hidden="true">
+        <svg
+          class="menu-blob"
+          viewBox="0 0 600 400"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0,200 C100,80 250,280 400,200 C550,120 620,320 600,400 L0,400Z"
+            fill="rgba(192,118,72,0.06)"
+          />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <p class="section-eyebrow">What We Offer</p>
+          <h2 class="section-heading">The MITTI Menu</h2>
+          <p class="section-sub">
+            Each item tells a story — of seasons, sources, and the slow art of
+            craft.
+          </p>
+        </div>
+
+        <!-- Tabs -->
+        <div
+          class="menu-tabs"
+          data-reveal="fade-up"
+          data-delay="100"
+          role="tablist"
+          aria-label="Menu categories"
+        >
+          <button
+            class="mtab active"
+            data-tab="coffee"
+            role="tab"
+            aria-selected="true"
+            aria-controls="tab-coffee"
+          >
+            ☕ Coffee &amp; Brews
+          </button>
+          <button
+            class="mtab"
+            data-tab="desserts"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-desserts"
+          >
+            🍮 Patisserie
+          </button>
+          <button
+            class="mtab"
+            data-tab="specials"
+            role="tab"
+            aria-selected="false"
+            aria-controls="tab-specials"
+          >
+            🍽 Chef's Table
+          </button>
+        </div>
+
+        <!-- COFFEE TAB -->
+        <div class="menu-grid active" id="tab-coffee" role="tabpanel">
+          <article class="mcard" data-reveal="fade-up" data-delay="0">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80&auto=format&fit=crop"
+                alt="Café au Lait"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Bestseller</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Café au Lait</h3>
+                <span class="mcard-price">₹220</span>
+              </div>
+              <p>
+                Classic French drip coffee with steamed whole milk, velvety and
+                smooth. Our most ordered morning ritual.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Hot</span
+                ><span class="mtag">Morning Special</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="80">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1485808191679-5f86510bd9d3?w=400&q=80&auto=format&fit=crop"
+                alt="Lavender Latte"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-gold">Signature</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Lavender Latte</h3>
+                <span class="mcard-price">₹280</span>
+              </div>
+              <p>
+                House-made Provence lavender syrup folded into espresso and oat
+                milk. Floral, dreamy, and utterly MITTI.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Hot / Iced</span
+                ><span class="mtag">Vegan Option</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="160">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&q=80&auto=format&fit=crop"
+                alt="Cold Brew Noir"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">New</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Cold Brew Noir</h3>
+                <span class="mcard-price">₹240</span>
+              </div>
+              <p>
+                18-hour slow-steeped cold brew, served over hand-chipped crystal
+                ice. Deep, chocolatey, transformative.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Iced</span><span class="mtag">Strong</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="240">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=400&q=80&auto=format&fit=crop"
+                alt="Honey Rose Espresso"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-rose">Limited</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Honey Rose Espresso</h3>
+                <span class="mcard-price">₹260</span>
+              </div>
+              <p>
+                Double espresso kissed with wild forest honey and Damask rose
+                water. Bold yet breathtakingly delicate.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Hot</span><span class="mtag">Seasonal</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="320">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1582192730841-2a682d7375f9?w=400&q=80&auto=format&fit=crop"
+                alt="Matcha Miel"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Vegan</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Matcha Miel</h3>
+                <span class="mcard-price">₹290</span>
+              </div>
+              <p>
+                Ceremonial-grade matcha whisked with raw honey and steamed
+                almond milk. A meditative cup for slow mornings.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Hot / Iced</span
+                ><span class="mtag">Caffeine-Light</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="400">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80&auto=format&fit=crop"
+                alt="Chamomile Soleil"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Caffeine-Free</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Chamomile Soleil</h3>
+                <span class="mcard-price">₹200</span>
+              </div>
+              <p>
+                Sun-dried chamomile and calendula petals steeped in spring
+                water, served with orange zest and raw honey on the side.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Herbal</span
+                ><span class="mtag">Relaxing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- DESSERTS TAB -->
+        <div class="menu-grid" id="tab-desserts" role="tabpanel">
+          <article class="mcard" data-reveal="fade-up" data-delay="0">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80&auto=format&fit=crop"
+                alt="Butter Croissant"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Freshly Baked</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Beurre Croissant</h3>
+                <span class="mcard-price">₹180</span>
+              </div>
+              <p>
+                Laminated with Normandy AOP butter, 72-hour cold-proofed, baked
+                at 5 AM. Golden, flaky, irreplaceable.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Classic</span
+                ><span class="mtag">Nut-Free</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="80">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&q=80&auto=format&fit=crop"
+                alt="Crème Brûlée"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-gold">Chef's Pride</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Crème Brûlée</h3>
+                <span class="mcard-price">₹320</span>
+              </div>
+              <p>
+                Three-day Tahitian vanilla bean custard beneath a perfectly
+                torched caramel crust, served tableside with ceremony.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Signature</span
+                ><span class="mtag">Weekend</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="160">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=400&q=80&auto=format&fit=crop"
+                alt="Chocolat Fondant"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Bestseller</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Chocolat Fondant</h3>
+                <span class="mcard-price">₹380</span>
+              </div>
+              <p>
+                Warm 70% Valrhona dark chocolate lava cake. Molten heart, crisp
+                shell, vanilla bean ice cream alongside.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Warm</span
+                ><span class="mtag">Indulgent</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="240">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400&q=80&auto=format&fit=crop"
+                alt="Tarte aux Figues"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-rose">Seasonal</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Tarte aux Figues</h3>
+                <span class="mcard-price">₹350</span>
+              </div>
+              <p>
+                Buttery shortcrust, almond frangipane cream, and fresh seasonal
+                Mission figs from Pune. Rustic and refined.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Seasonal</span
+                ><span class="mtag">Vegetarian</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="320">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80&auto=format&fit=crop"
+                alt="Rose Madeleine"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">New</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Rose Madeleine</h3>
+                <span class="mcard-price">₹160</span>
+              </div>
+              <p>
+                Shell-shaped French sponge cakes with Damascus rose water,
+                cardamom, and a white chocolate glaze. Delicately perfumed.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Light</span
+                ><span class="mtag">Aromatic</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="400">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&q=80&auto=format&fit=crop"
+                alt="Blueberry Galette"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Rustic</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Galette aux Myrtilles</h3>
+                <span class="mcard-price">₹290</span>
+              </div>
+              <p>
+                Free-form rustic pastry with wild blueberries, lemon zest, and
+                crème fraîche. French countryside on a plate.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Seasonal</span
+                ><span class="mtag">Sharing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SPECIALS TAB -->
+        <div class="menu-grid" id="tab-specials" role="tabpanel">
+          <article class="mcard" data-reveal="fade-up" data-delay="0">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80&auto=format&fit=crop"
+                alt="Croque Monsieur"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Bestseller</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Croque Monsieur</h3>
+                <span class="mcard-price">₹380</span>
+              </div>
+              <p>
+                Toasted brioche, aged Gruyère béchamel, premium Bayonne ham. The
+                definitive French café sandwich, made properly.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Warm</span><span class="mtag">Classic</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="80">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80&auto=format&fit=crop"
+                alt="Salade Niçoise"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-gold">Chef's Pick</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Salade Niçoise</h3>
+                <span class="mcard-price">₹420</span>
+              </div>
+              <p>
+                Seared tuna, haricots verts, Niçoise olives, quail eggs,
+                heritage tomatoes, and a Dijon-tarragon vinaigrette.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Light</span
+                ><span class="mtag">Gluten-Free</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="160">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80&auto=format&fit=crop"
+                alt="Oeufs en Cocotte"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Weekend</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Oeufs en Cocotte</h3>
+                <span class="mcard-price">₹340</span>
+              </div>
+              <p>
+                Farm eggs baked in cream with wild mushrooms, truffle oil, and
+                fine herbs. Comfort in its most elegant ramekin.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Warm</span
+                ><span class="mtag">Vegetarian</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="240">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80&auto=format&fit=crop"
+                alt="Soupe à l'Oignon"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag">Winter</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Soupe à l'Oignon</h3>
+                <span class="mcard-price">₹360</span>
+              </div>
+              <p>
+                Six-hour caramelized onion consommé topped with toasted
+                sourdough and a molten Gruyère crust. A hug in a bowl.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Hearty</span
+                ><span class="mtag">Vegetarian</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="320">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80&auto=format&fit=crop"
+                alt="Plateau de Fromages"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-rose">For Two</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Plateau de Fromages</h3>
+                <span class="mcard-price">₹520</span>
+              </div>
+              <p>
+                A curated board of Brie, aged Comté, and local goat cheese with
+                fig jam, honeycomb, walnuts, and warm baguette.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Sharing</span
+                ><span class="mtag">Vegetarian</span>
+              </div>
+            </div>
+          </article>
+          <article class="mcard" data-reveal="fade-up" data-delay="400">
+            <div class="mcard-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=400&q=80&auto=format&fit=crop"
+                alt="Crêpes Suzette"
+                loading="lazy"
+              />
+              <div class="mcard-img-overlay"></div>
+              <span class="mcard-tag tag-gold">Tableside</span>
+            </div>
+            <div class="mcard-body">
+              <div class="mcard-top">
+                <h3>Crêpes Suzette</h3>
+                <span class="mcard-price">₹440</span>
+              </div>
+              <p>
+                Silken crêpes flambéed tableside in orange-Grand Marnier butter.
+                Theatrical, fragrant, and completely unforgettable.
+              </p>
+              <div class="mcard-footer">
+                <span class="mtag">Experience</span
+                ><span class="mtag">Seasonal</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- curved divider -->
+      <div class="curve-divider" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 100"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,0 C480,100 960,0 1440,0 L1440,100 L0,100Z"
+            fill="var(--brown-deep)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══════════════ FEATURED ══════════════ -->
+    <section class="featured" id="featured" aria-label="Signature specials">
+      <div class="featured-bg-word" aria-hidden="true">MITTI</div>
+
+      <div class="container">
+        <div class="section-header dark-header" data-reveal="fade-up">
+          <p class="section-eyebrow eyebrow-light">Signature Collection</p>
+          <h2 class="section-heading heading-light">What MITTI is Known For</h2>
+          <p class="section-sub sub-light">
+            Three things our guests mention in every review, every time.
+          </p>
+        </div>
+
+        <div class="featured-layout">
+          <!-- Large card -->
+          <div class="fcard fcard-large" data-reveal="fade-right">
+            <div class="fcard-img">
+              <img
+                src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700&q=85&auto=format&fit=crop"
+                alt="The MITTI Blend espresso"
+                loading="lazy"
+              />
+              <div class="fcard-img-grad"></div>
+            </div>
+            <div class="fcard-content">
+              <span class="fcard-eyebrow">House Espresso</span>
+              <h3>The MITTI Blend</h3>
+              <p>
+                A marriage of Ethiopian Yirgacheffe and Colombian Huila,
+                slow-roasted to a velvet medium-dark by our in-house
+                roastmaster. Notes of dark cherry, toasted hazelnut, and a long
+                finish of warm spice. This is the cup that made MITTI famous —
+                guests have been known to cry on their first sip. We're not
+                exaggerating.
+              </p>
+              <ul class="fcard-notes">
+                <li>🍒 Dark Cherry &amp; Plum</li>
+                <li>🌰 Toasted Hazelnut</li>
+                <li>🌶 Warm Spice Finish</li>
+              </ul>
+              <a href="#contact" class="btn-primary">Order Now</a>
+            </div>
+          </div>
+
+          <!-- Side cards -->
+          <div class="fcard-stack">
+            <div
+              class="fcard fcard-sm"
+              data-reveal="fade-left"
+              data-delay="100"
+            >
+              <div class="fcard-img fcard-img-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=80&auto=format&fit=crop"
+                  alt="MITTI Morning Set"
+                  loading="lazy"
+                />
+                <div class="fcard-img-grad"></div>
+                <span class="fcard-badge">Morning Ritual</span>
+              </div>
+              <div class="fcard-content fcard-content-sm">
+                <h3>The Morning Set</h3>
+                <p>
+                  Lavender latte + hand-laminated croissant + seasonal fruit
+                  bowl. Our most beloved pairing, available until noon. Come
+                  early — they sell out by 10.
+                </p>
+                <a href="#contact" class="btn-outline btn-sm btn-light"
+                  >Reserve</a
+                >
+              </div>
+            </div>
+
+            <div
+              class="fcard fcard-sm"
+              data-reveal="fade-left"
+              data-delay="200"
+            >
+              <div class="fcard-img fcard-img-sm">
+                <img
+                  src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=500&q=80&auto=format&fit=crop"
+                  alt="Grand Crème Brûlée"
+                  loading="lazy"
+                />
+                <div class="fcard-img-grad"></div>
+                <span class="fcard-badge fcard-badge-gold">Chef's Secret</span>
+              </div>
+              <div class="fcard-content fcard-content-sm">
+                <h3>Grand Crème Brûlée</h3>
+                <p>
+                  Three-day vanilla custard. Torched tableside. A Sunday ritual
+                  our regulars plan their week around. Reserve your ramekin in
+                  advance.
+                </p>
+                <a href="#contact" class="btn-outline btn-sm btn-light"
+                  >Reserve</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave out -->
+      <div class="wave-out" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 80"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,40 C360,0 1080,80 1440,40 L1440,80 L0,80Z"
+            fill="var(--cream)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══════════════ GALLERY ══════════════ -->
+    <section class="gallery-section" id="gallery" aria-label="Photo gallery">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <p class="section-eyebrow">At MITTI</p>
+          <h2 class="section-heading">Every Corner Tells a Story</h2>
+          <p class="section-sub">
+            Step inside our world — captured in light and warmth.
+          </p>
+        </div>
+
+        <div class="gallery-masonry" data-reveal="fade-up" data-delay="100">
+          <div class="gitem gitem-tall">
+            <img
+              src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=500&q=80&auto=format&fit=crop"
+              alt="MITTI interior ambiance"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>The Haveli Hall</span></div>
+          </div>
+          <div class="gitem">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500&q=80&auto=format&fit=crop"
+              alt="Latte art"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>Latte Artistry</span></div>
+          </div>
+          <div class="gitem">
+            <img
+              src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=500&q=80&auto=format&fit=crop"
+              alt="Coffee beans"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>Single Origin Beans</span></div>
+          </div>
+          <div class="gitem gitem-wide">
+            <img
+              src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=700&q=80&auto=format&fit=crop"
+              alt="Café atmosphere"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>The Garden Terrace</span></div>
+          </div>
+          <div class="gitem">
+            <img
+              src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=500&q=80&auto=format&fit=crop"
+              alt="Pastries"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>Morning Pastries</span></div>
+          </div>
+          <div class="gitem gitem-tall">
+            <img
+              src="https://images.unsplash.com/photo-1502303103919-a5c26d5f1a3c?w=500&q=80&auto=format&fit=crop"
+              alt="Coffee moments"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>A Quiet Moment</span></div>
+          </div>
+          <div class="gitem">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&q=80&auto=format&fit=crop"
+              alt="MITTI bar"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>The Espresso Bar</span></div>
+          </div>
+          <div class="gitem">
+            <img
+              src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=500&q=80&auto=format&fit=crop"
+              alt="Beautiful food"
+              loading="lazy"
+            />
+            <div class="gitem-overlay"><span>Chef's Plating</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave -->
+      <div class="wave-divider" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 80"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,0 C720,80 1440,0 1440,0 L1440,80 L0,80Z"
+            fill="var(--cream-dark)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══════════════ TESTIMONIALS ══════════════ -->
+    <section
+      class="testimonials"
+      id="testimonials"
+      aria-label="Guest testimonials"
+    >
+      <svg
+        class="testi-blob"
+        viewBox="0 0 500 500"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M250,60 C370,30 460,140 440,260 C420,380 300,460 180,430 C60,400 20,280 50,160 C80,40 170,85 250,60Z"
+          fill="rgba(192,118,72,0.06)"
+        />
+      </svg>
+
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <p class="section-eyebrow">Guest Stories</p>
+          <h2 class="section-heading">What Our Guests Say</h2>
+          <p class="section-sub">
+            Words from the hearts of the people who made MITTI their second
+            home.
+          </p>
+        </div>
+
+        <div class="testi-grid">
+          <div class="tcard" data-reveal="fade-up" data-delay="0">
+            <div class="tcard-quote">❝</div>
+            <p class="tcard-text">
+              Walking into MITTI feels like stepping off a Jaipur street and
+              landing somewhere between a Paris side-street and a grandmother's
+              garden. The lavender latte is not a drink — it's a memory. I've
+              been coming every week for three years and I still feel like a
+              first-time guest who's found something secret.
+            </p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">A</div>
+              <div class="tcard-info">
+                <strong>Anika Sharma</strong>
+                <span>Food writer &amp; lifestyle blogger, Delhi</span>
+              </div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+
+          <div
+            class="tcard tcard-featured"
+            data-reveal="fade-up"
+            data-delay="120"
+          >
+            <div class="tcard-quote">❝</div>
+            <p class="tcard-text">
+              I have eaten at Michelin-starred restaurants across seven
+              countries and nothing has given me the peace that a Sunday
+              afternoon at MITTI does. The crème brûlée is technically perfect —
+              but more than that, it's made with visible love. That matters more
+              than any star on a door. The staff remember my name. The jasmine
+              in the courtyard was in full bloom my last visit. I will go back
+              every chance I get.
+            </p>
+            <div class="tcard-author">
+              <div class="tcard-avatar tcard-av-gold">R</div>
+              <div class="tcard-info">
+                <strong>Rohan Mehta</strong>
+                <span>Principal Architect &amp; long-time regular, Jaipur</span>
+              </div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+
+          <div class="tcard" data-reveal="fade-up" data-delay="240">
+            <div class="tcard-quote">❝</div>
+            <p class="tcard-text">
+              Sunday mornings have a new religion and it's called MITTI. Garden
+              seating, the morning set, the sound of jazz from somewhere inside
+              — I don't reach for my phone here. I reach for the next sip.
+              That's the rarest thing a place can give you in 2024.
+            </p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">P</div>
+              <div class="tcard-info">
+                <strong>Priya Nair</strong>
+                <span>Brand designer, Jaipur</span>
+              </div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+
+          <div class="tcard" data-reveal="fade-up" data-delay="360">
+            <div class="tcard-quote">❝</div>
+            <p class="tcard-text">
+              As a pastry chef trained in Lyon, I am almost professionally
+              incapable of enjoying other kitchens. MITTI's galette brought me
+              genuine tears. Real butter, real technique, and a soul I can
+              taste. I left the recipe card with the owner. They declined to
+              share theirs. Respect.
+            </p>
+            <div class="tcard-author">
+              <div class="tcard-avatar">S</div>
+              <div class="tcard-info">
+                <strong>Siddharth Joshi</strong>
+                <span>Pastry chef, Mumbai</span>
+              </div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section class="contact" id="contact" aria-label="Contact and visit">
+      <div class="contact-top-wave" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 80"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,40 C480,0 960,80 1440,40 L1440,0 L0,0Z"
+            fill="var(--cream-dark)"
+          />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <p class="section-eyebrow">Find Us</p>
+          <h2 class="section-heading">Come Visit MITTI</h2>
+          <p class="section-sub">
+            We keep a chair warm, always. No reservation required — though it
+            helps on weekends.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Info side -->
+          <div class="contact-info" data-reveal="fade-right">
+            <div class="cinfo-card">
+              <div class="cinfo-icon">📍</div>
+              <div>
+                <h4>Our Address</h4>
+                <p>
+                  12, Rue de Jardin, Civil Lines<br />Jaipur, Rajasthan 302
+                  006<br /><em>(Look for the jasmine gate)</em>
+                </p>
+              </div>
+            </div>
+            <div class="cinfo-card">
+              <div class="cinfo-icon">📞</div>
+              <div>
+                <h4>Call or WhatsApp</h4>
+                <p>+91 98765 43210</p>
+                <p>+91 0141 233 4455</p>
+              </div>
+            </div>
+            <div class="cinfo-card">
+              <div class="cinfo-icon">✉️</div>
+              <div>
+                <h4>Email Us</h4>
+                <p>hello@mitti.cafe</p>
+                <p>reservations@mitti.cafe</p>
+              </div>
+            </div>
+            <div class="cinfo-card">
+              <div class="cinfo-icon">🕰</div>
+              <div>
+                <h4>Hours</h4>
+                <p>Monday – Friday &nbsp; 7:30 AM – 9:00 PM</p>
+                <p>Saturday – Sunday &nbsp; 8:00 AM – 10:00 PM</p>
+                <p class="hours-note">Kitchen closes 45 min before closing.</p>
+              </div>
+            </div>
+            <div class="cinfo-note">
+              <span>🌸</span>
+              <p>
+                Private events, studio bookings, and exclusive tasting sessions
+                available. Write to us at <em>events@mitti.cafe</em>
+              </p>
+            </div>
+          </div>
+
+          <!-- Form side -->
+          <div class="contact-form-wrap" data-reveal="fade-left">
+            <form class="cform" id="contactForm" novalidate autocomplete="off">
+              <h3>Send Us a Message</h3>
+              <p class="form-intro">
+                Questions, reservations, feedback — we read every single
+                message.
+              </p>
+
+              <div class="form-row two-col">
+                <div class="fgroup">
+                  <label for="cf-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="cf-name"
+                    name="name"
+                    placeholder="Anika Sharma"
+                    required
+                  />
+                </div>
+                <div class="fgroup">
+                  <label for="cf-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="cf-email"
+                    name="email"
+                    placeholder="hello@you.com"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="fgroup">
+                <label for="cf-subject">Subject</label>
+                <input
+                  type="text"
+                  id="cf-subject"
+                  name="subject"
+                  placeholder="Table reservation, feedback, event enquiry…"
+                />
+              </div>
+              <div class="fgroup">
+                <label for="cf-message">Your Message</label>
+                <textarea
+                  id="cf-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell us anything — we are great listeners."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary form-submit-btn">
+                <span>Send Message</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" />
+                </svg>
+              </button>
+              <div
+                class="form-success"
+                id="formSuccess"
+                aria-live="polite"
+                hidden
+              >
+                <span>✦</span> Message received! We'll reply within 24 hours.
+                See you at MITTI ☕
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer" role="contentinfo">
+      <div class="footer-wave" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 80"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+        >
+          <path
+            d="M0,20 C360,80 1080,0 1440,40 L1440,0 L0,0Z"
+            fill="var(--cream)"
+          />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="footer-body">
+          <div class="footer-brand-col">
+            <span class="footer-logo">MITTI</span>
+            <p class="footer-tagline">
+              Where earth meets espresso.<br />A slow café, always.
+            </p>
+            <div class="footer-social">
+              <a href="#" class="fsoc" aria-label="Instagram">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="fsoc" aria-label="Facebook">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path
+                    d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="fsoc" aria-label="Pinterest">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83l1.19-5.04s-.3-.61-.3-1.52c0-1.43.83-2.5 1.86-2.5.88 0 1.3.66 1.3 1.45 0 .88-.56 2.21-.85 3.43-.24 1.03.51 1.86 1.52 1.86 1.83 0 3.24-1.93 3.24-4.71 0-2.46-1.77-4.18-4.29-4.18-2.92 0-4.63 2.19-4.63 4.46 0 .88.34 1.83.76 2.35.08.1.09.2.07.3l-.28 1.14c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.42-2.03-3.89 0-3.15 2.29-6.05 6.61-6.05 3.47 0 6.16 2.47 6.16 5.77 0 3.44-2.17 6.21-5.18 6.21-1.01 0-1.96-.53-2.29-1.14l-.62 2.33c-.23.87-.84 1.96-1.25 2.62.94.29 1.94.45 2.97.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Explore</h5>
+            <ul>
+              <li><a href="#about">About MITTI</a></li>
+              <li><a href="#menu">The Full Menu</a></li>
+              <li><a href="#featured">Signature Items</a></li>
+              <li><a href="#gallery">Photo Gallery</a></li>
+              <li><a href="#testimonials">Guest Stories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Visit</h5>
+            <ul>
+              <li><a href="#contact">Directions</a></li>
+              <li><a href="#contact">Reserve a Table</a></li>
+              <li><a href="#">Gift Cards</a></li>
+              <li><a href="#">Private Events</a></li>
+              <li><a href="#">Catering</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Opening Hours</h5>
+            <ul class="hours-ul">
+              <li><span>Mon – Fri</span><span>7:30 – 21:00</span></li>
+              <li><span>Saturday</span><span>8:00 – 22:00</span></li>
+              <li><span>Sunday</span><span>8:00 – 22:00</span></li>
+            </ul>
+            <address class="footer-addr">
+              12, Rue de Jardin<br />Civil Lines, Jaipur 302006
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 MITTI Café. All rights reserved. Made with ☕ in Jaipur.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <span>·</span>
+            <a href="#">Terms of Service</a>
+            <span>·</span>
+            <a href="#">Accessibility</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-top" id="backTop" aria-label="Back to top">
+      <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+      >
+        <path d="M18 15l-6-6-6 6" />
+      </svg>
+    </button>
+
+    <script src="app.js"></script>
+  </body>
+</html>
